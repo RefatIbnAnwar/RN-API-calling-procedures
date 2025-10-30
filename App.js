@@ -1,11 +1,19 @@
 import { StatusBar } from "expo-status-bar";
-import { StyleSheet, Text, View } from "react-native";
+import { StyleSheet, Text, View, FlatList } from "react-native";
 import FetchAPIExample from "./FetchAPIExample";
+import AxiosExample from "./AxiosExample";
 
 export default function App() {
   return (
     <View style={styles.container}>
-      <FetchAPIExample />
+      <FlatList
+        data={[
+          { id: "1", component: FetchAPIExample },
+          { id: "2", component: AxiosExample },
+        ]}
+        keyExtractor={(item) => item.id}
+        renderItem={({ item }) => <item.component />}
+      />
     </View>
   );
 }
