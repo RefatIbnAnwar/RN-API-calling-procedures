@@ -4,6 +4,7 @@ import FetchAPIExample from "./FetchAPIExample";
 import AxiosExample from "./AxiosExample";
 import CustomHookExample from "./useAPI";
 import AsyncAwaitExample from "./AsyncAwaitExample";
+import ServiceClassExample from "./ServiceClassExample";
 
 export default function App() {
   return (
@@ -14,6 +15,7 @@ export default function App() {
           { id: "2", component: AxiosExample },
           { id: "3", component: CustomHookExample },
           { id: "4", component: AsyncAwaitExample },
+          { id: "5", component: ServiceClassExample },
         ]}
         keyExtractor={(item) => item.id}
         renderItem={({ item }) => <item.component />}
