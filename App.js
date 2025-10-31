@@ -2,6 +2,7 @@ import { StatusBar } from "expo-status-bar";
 import { StyleSheet, Text, View, FlatList } from "react-native";
 import FetchAPIExample from "./FetchAPIExample";
 import AxiosExample from "./AxiosExample";
+import CustomHookExample from "./useAPI";
 
 export default function App() {
   return (
@@ -10,6 +11,7 @@ export default function App() {
         data={[
           { id: "1", component: FetchAPIExample },
           { id: "2", component: AxiosExample },
+          { id: "3", component: CustomHookExample },
         ]}
         keyExtractor={(item) => item.id}
         renderItem={({ item }) => <item.component />}
